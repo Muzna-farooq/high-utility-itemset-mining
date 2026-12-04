@@ -1,0 +1,7 @@
+Java=21.0.13.1
+VM=OpenJDK 64-Bit Server VM
+OS=Linux amd64
+SPMF=lib/spmf-reference-java17.jar
+SHA256=fba1c18b0b7b762f630346648495c1246db7b757ccffc4767a566a084cc57778
+Warm-up=1 per scenario and implementation; measured repetitions=5; median; alternating order
+Core timer=own mining only (supplementary). Comparable API timers on BOTH sides include reading the same input + mining + support/utility output file writing. Class loading, input export, dictionaries, independent value checks and final diff excluded. Own API includes support annotation and canonical output ordering; SPMF writes native output.

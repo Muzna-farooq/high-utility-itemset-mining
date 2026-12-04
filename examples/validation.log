@@ -1,0 +1,47 @@
+[OK] 511 exhaustive comparisons; CSV normalization, row counts, missing utilities, persistence and threshold checks.
+[OK] 45153 support-boundary, normalization, duplicate-output and utility-export checks
+SYNTHETIC demonstration only; not the real MIMIC reference results.
+Quantity = number of prescription rows, not dose; drug names normalized.
+20 stays, 7 medications
+Total database utility = 130
+delta,HUI_count,max_size,elapsed_ms
+20,11,3,6.739
+  {atorvastatin} utility=21
+  {metformin, atorvastatin} utility=20
+  {lisinopril, metformin, atorvastatin} utility=24
+  {lisinopril, atorvastatin} utility=30
+  {lisinopril, metformin} utility=27
+  {heparin} utility=45
+  {furosemide, heparin} utility=51
+  {lisinopril, furosemide, heparin} utility=57
+  {lisinopril, heparin} utility=51
+  {lisinopril, furosemide} utility=20
+  {lisinopril} utility=32
+40,4,3,0.412
+  {heparin} utility=45
+  {furosemide, heparin} utility=51
+  {lisinopril, furosemide, heparin} utility=57
+  {lisinopril, heparin} utility=51
+60,0,0,0.924
+Utilities are simulated costs; these results have no clinical interpretation.
+d1,Apriori,3,5,7,7,true,0.111489,0.638159,0.388295,5
+d1,LCM,3,5,5,5,true,0.042561,0.490563,0.410732,5
+synthetic_diagnoses,Apriori,5,20,8,8,true,0.149928,0.776383,0.436743,5
+synthetic_diagnoses,LCM,5,20,7,7,true,0.054707,0.600157,0.702098,5
+Transaction count :20
+Transaction count :20
+Transaction count :20
+Transaction count :20
+Transaction count :20
+Transaction count :20
+synthetic_prescriptions,HUIM_vs_EFIM,20,20,11,11,true,0.131017,0.533377,0.456667,5
+Transaction count :20
+Transaction count :20
+Transaction count :20
+Transaction count :20
+Transaction count :20
+Transaction count :20
+synthetic_prescriptions,HUIM_vs_EFIM,40,20,4,4,true,0.095664,0.646688,0.469001,5
+boundary,Apriori,2,3,3,3,true,0.028865,0.275546,0.232192,5
+boundary,LCM,2,3,2,2,true,0.011822,0.245934,0.212687,5
+[OK] 8 comparisons matched complete itemsets and values. Results: results/milestone5
